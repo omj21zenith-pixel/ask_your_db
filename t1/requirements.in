@@ -1,0 +1,10 @@
+# Direct runtime dependencies. requirements.txt is compiled from this file:
+#   uv pip compile requirements.in --universal --python-version 3.12 -o requirements.txt
+streamlit==1.69.0
+langchain==1.7.1
+langchain-google-genai==4.6.1
+supabase==2.34.3
+psycopg[binary]==3.3.11
+psycopg-pool==3.3.4
+sqlglot==30.41.0
+pydantic-settings==2.16.4
